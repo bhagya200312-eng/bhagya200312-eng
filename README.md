@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there, I'm Piyumi Bhagya Senavirathna 👋
 
-<!--
-**bhagya200312-eng/bhagya200312-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am an Information Technology (IT) Undergraduate with a passion for software development, web development, and business analysis. I enjoy designing and developing innovative solutions that solve real-world problems while continuously improving my technical and analytical skills.
 
-Here are some ideas to get you started:
+## 🎓 Education
+- Higher National Diploma in Information Technology (HNDIT) Undergraduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Skills
+- Web Development
+- Java Development
+- PHP Development
+- Software Development
+- Business Analysis
+- Database Management
+- System Analysis & Design
+
+## 🚀 Interests
+- Software Engineering
+- Web Technologies
+- Business Analysis
+- UI/UX Design
+- Emerging Technologies
+
+## 🌱 Currently Learning
+- Advanced Software Development
+- Modern Web Technologies
+- Business Analysis Techniques
+- Software Testing & Quality Assurance
+
+## 📫 Connect With Me
+- GitHub: https://github.com/your-username
+- LinkedIn: Add your LinkedIn profile link
+
+---
+⭐ Passionate about building innovative software solutions and continuously learning new technologies.
